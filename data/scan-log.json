@@ -1,0 +1,51 @@
+[
+  {
+    "source": "UPSC Recruitment Advertisements",
+    "url": "https://upsc.gov.in/whats-new",
+    "checked_at": "2026-12-05T07:47:26.219420+00:00",
+    "status": "ok",
+    "candidate_links_found": 5
+  },
+  {
+    "source": "Staff Selection Commission",
+    "url": "https://ssc.gov.in/",
+    "checked_at": "2026-12-05T07:47:29.038331+00:00",
+    "status": "ok",
+    "candidate_links_found": 0
+  },
+  {
+    "source": "Railway Recruitment Board notices (sample regional board)",
+    "url": "https://www.rrbcdg.gov.in/employment-notices.php",
+    "checked_at": "2026-12-05T07:47:30.300850+00:00",
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='www.rrbcdg.gov.in', port=443): Max retries exceeded with url: /employment-notices.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rrbcdg.gov.in', port=443) at 0x7318f5f50770>, 'Connection to www.rrbcdg.gov.in timed out. (connect timeout=25)'))"
+  },
+  {
+    "source": "Institute of Banking Personnel Selection",
+    "url": "https://www.ibps.in/",
+    "checked_at": "2026-12-05T07:47:56.131516+00:00",
+    "status": "ok",
+    "candidate_links_found": 10
+  },
+  {
+    "source": "India Post vacancies",
+    "url": "https://www.indiapost.gov.in/vacancies",
+    "checked_at": "2026-12-05T07:47:58.112125+00:00",
+    "status": "ok",
+    "candidate_links_found": 5
+  },
+  {
+    "source": "Maharashtra Public Service Commission",
+    "url": "https://mpsc.gov.in/adv_notification/8",
+    "checked_at": "2026-12-05T07:48:00.129399+00:00",
+    "status": "ok",
+    "candidate_links_found": 0
+  },
+  {
+    "source": "Maharashtra Police recruitment",
+    "url": "https://www.mahapolice.gov.in/police-recruitment",
+    "checked_at": "2026-12-05T07:48:00.967015+00:00",
+    "status": "ok",
+    "candidate_links_found": 4
+  }
+]
