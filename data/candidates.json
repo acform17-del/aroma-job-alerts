@@ -1,1 +1,266 @@
-[]
+[
+  {
+    "id": "b4d5ce3e5595ee35",
+    "title": "Gazette Notifications Gazette Notifications",
+    "source": "India Post vacancies",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+    "source_page": "https://www.indiapost.gov.in/vacancies",
+    "detected_at": "2026-12-05T07:48:00.129061+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "a868aed13784e747",
+    "title": "Online GDS Recruitment",
+    "source": "India Post vacancies",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://www.indiapost.gov.in/vacancies/online-gds",
+    "source_page": "https://www.indiapost.gov.in/vacancies",
+    "detected_at": "2026-12-05T07:48:00.129236+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "51e99996ef2ff18d",
+    "title": "Recruitment Rules Recruitment Rules",
+    "source": "India Post vacancies",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://www.indiapost.gov.in/documents/recruitmentrules",
+    "source_page": "https://www.indiapost.gov.in/vacancies",
+    "detected_at": "2026-12-05T07:48:00.129118+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "496bd2b5da575d54",
+    "title": "Recruitments",
+    "source": "India Post vacancies",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://www.indiapost.gov.in/vacancies/recruitments",
+    "source_page": "https://www.indiapost.gov.in/vacancies",
+    "detected_at": "2026-12-05T07:48:00.129206+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "5eaa15ee3fff82dd",
+    "title": "Vacancies Vacancies",
+    "source": "India Post vacancies",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://www.indiapost.gov.in/vacancies",
+    "source_page": "https://www.indiapost.gov.in/vacancies",
+    "detected_at": "2026-12-05T07:48:00.128952+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "4e27014ee8f5f603",
+    "title": "IBPS Careers",
+    "source": "Institute of Banking Personnel Selection",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26/",
+    "source_page": "https://www.ibps.in/",
+    "detected_at": "2026-12-05T07:47:58.111639+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "66a80b7c14ea4329",
+    "title": "IEB Direct Recruitment Drive for Management Trainees and Managers Registration From 27-Nov-2026",
+    "source": "Institute of Banking Personnel Selection",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://ibpsreg.ibps.in/iebmtmnov26/",
+    "source_page": "https://www.ibps.in/",
+    "detected_at": "2026-12-05T07:47:58.111817+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "1ac6fddf1d066b8d",
+    "title": "MANIT Recruitment of various Group ‘B’ & ‘C’ Non-Teaching Positions Registration From 13-Nov-2026",
+    "source": "Institute of Banking Personnel Selection",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://ibpsreg.ibps.in/manitboct26/",
+    "source_page": "https://www.ibps.in/",
+    "detected_at": "2026-12-05T07:47:58.111945+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "712e0034d3f45606",
+    "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
+    "source": "Institute of Banking Personnel Selection",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://www.ibps.in/index.php/services",
+    "source_page": "https://www.ibps.in/",
+    "detected_at": "2026-12-05T07:47:58.112077+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "edff72f499d478c3",
+    "title": "PSB Lateral Recruitment of Specialist Officers Registration From 01-Dec-2026",
+    "source": "Institute of Banking Personnel Selection",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://ibpsreg.ibps.in/psbltoct26/",
+    "source_page": "https://www.ibps.in/",
+    "detected_at": "2026-12-05T07:47:58.111742+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "94448cd3e4172bdc",
+    "title": "RECRUITMENT EXAMS",
+    "source": "Institute of Banking Personnel Selection",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://www.ibps.in/index.php/recruitment/",
+    "source_page": "https://www.ibps.in/",
+    "detected_at": "2026-12-05T07:47:58.112022+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "974ed17fa7356953",
+    "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
+    "source": "Institute of Banking Personnel Selection",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://ibpsreg.ibps.in/sbirajmoct26/",
+    "source_page": "https://www.ibps.in/",
+    "detected_at": "2026-12-05T07:47:58.111780+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "5d9db11cc3068993",
+    "title": "SBI Recruitment of Specialist Cadre Officers (Manager (Security) / Deputy Manager (Security)) Registration From 04-Nov-2026",
+    "source": "Institute of Banking Personnel Selection",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://ibpsreg.ibps.in/sbirscooct26/",
+    "source_page": "https://www.ibps.in/",
+    "detected_at": "2026-12-05T07:47:58.111980+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "c8e74e922081bcfa",
+    "title": "SBI Recruitment Of Specialist Cadre Officers on Regular Basis Registration From 20-Nov-2026",
+    "source": "Institute of Banking Personnel Selection",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://ibpsreg.ibps.in/sbifteoct26/",
+    "source_page": "https://www.ibps.in/",
+    "detected_at": "2026-12-05T07:47:58.111903+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "250baf7968e5add5",
+    "title": "SIDBI Recruitment of Officers Registration From 21-Nov-2026",
+    "source": "Institute of Banking Personnel Selection",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://ibpsreg.ibps.in/sidbimay26/",
+    "source_page": "https://www.ibps.in/",
+    "detected_at": "2026-12-05T07:47:58.111868+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "57f34db379daadd2",
+    "title": "Advertisements",
+    "source": "UPSC Recruitment Advertisements",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://www.upsc.gov.in/advertisements/",
+    "source_page": "https://upsc.gov.in/whats-new",
+    "detected_at": "2026-12-05T07:47:29.037912+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "14a0da259f41446a",
+    "title": "Recruitment",
+    "source": "UPSC Recruitment Advertisements",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://www.upsc.gov.in/whats-new/",
+    "source_page": "https://upsc.gov.in/whats-new",
+    "detected_at": "2026-12-05T07:47:29.037855+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "0a28848b3e78cdc7",
+    "title": "Recruitment Cases kept on hold on account of Pending Litigations",
+    "source": "UPSC Recruitment Advertisements",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://www.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
+    "source_page": "https://upsc.gov.in/whats-new",
+    "detected_at": "2026-12-05T07:47:29.038058+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "acdb89a6abc3663e",
+    "title": "Recruitment Representation on Question Papers",
+    "source": "UPSC Recruitment Advertisements",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://www.upsc.gov.in/recruitment-representation-on-question-papers/",
+    "source_page": "https://upsc.gov.in/whats-new",
+    "detected_at": "2026-12-05T07:47:29.038276+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "978e4fef77681485",
+    "title": "Schedule for Recruitment Tests and Interviews",
+    "source": "UPSC Recruitment Advertisements",
+    "region": "All India",
+    "category": "Government",
+    "official_url": "https://www.upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews/",
+    "source_page": "https://upsc.gov.in/whats-new",
+    "detected_at": "2026-12-05T07:47:29.038112+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "021cd6fcf54df777",
+    "title": "पोलिस भरती",
+    "source": "Maharashtra Police recruitment",
+    "region": "Maharashtra",
+    "category": "Government",
+    "official_url": "https://www.mahapolice.gov.in/police-recru.php",
+    "source_page": "https://www.mahapolice.gov.in/police-recruitment",
+    "detected_at": "2026-12-05T07:48:02.392317+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "f3f878e5b49cf5b6",
+    "title": "पोलीस शिपाई भरती २०२२-२३ निकाल",
+    "source": "Maharashtra Police recruitment",
+    "region": "Maharashtra",
+    "category": "Government",
+    "official_url": "https://www.mahapolice.gov.in/police-recruitment/",
+    "source_page": "https://www.mahapolice.gov.in/police-recruitment",
+    "detected_at": "2026-12-05T07:48:02.391190+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "bf844f648ae2f643",
+    "title": "पोलीस शिपाई भरती २०२४-२५, माहिती",
+    "source": "Maharashtra Police recruitment",
+    "region": "Maharashtra",
+    "category": "Government",
+    "official_url": "https://www.mahapolice.gov.in/police-recru.php/",
+    "source_page": "https://www.mahapolice.gov.in/police-recruitment",
+    "detected_at": "2026-12-05T07:48:02.390957+00:00",
+    "status": "pending_review"
+  },
+  {
+    "id": "16d93483d53e39a8",
+    "title": "प्रतिनियुक्ती",
+    "source": "Maharashtra Police recruitment",
+    "region": "Maharashtra",
+    "category": "Government",
+    "official_url": "https://www.mahapolice.gov.in/deputations/",
+    "source_page": "https://www.mahapolice.gov.in/police-recruitment",
+    "detected_at": "2026-12-05T07:48:02.392376+00:00",
+    "status": "pending_review"
+  }
+]
