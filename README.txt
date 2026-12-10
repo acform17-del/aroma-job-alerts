@@ -143,3 +143,28 @@ ADMIN JOB POSTINGS APPROVAL AREA
 - This approval panel prepares the approved JSON file; it does not write to
   GitHub automatically. Keep admin credentials in Netlify environment
   variables, never in public files.
+
+
+FINAL PACKAGE NOTES
+-------------------
+- Public job cards display English first and Hindi immediately below it.
+- About Us, Contact Us and Login/Register request pages are included.
+- The public Login/Register page currently sends an account request through
+  WhatsApp; it is NOT a public user-account authentication/database system.
+  A real student login system requires a configured identity provider/backend.
+- Private administrator login is handled by the Netlify Function. Before using
+  /admin.html, set ADMIN_PASSWORD and ADMIN_SESSION_SECRET (a long random
+  secret) in Netlify environment variables and redeploy.
+- Admin job approvals are held in the browser until Download approved jobs JSON
+  is clicked. Upload the downloaded published.json into the repository's data/
+  folder and commit it to publish.
+- WhatsApp sharing opens the WhatsApp composer. The administrator must choose
+  a destination and confirm; this package does not auto-post to a channel/group.
+- Social links configured:
+  WhatsApp: https://whatsapp.com/channel/0029VbCJNLa0AgWEG5FkwR42
+  Telegram: https://t.me/aromacomputetjobs
+  Instagram: https://www.instagram.com/aroma_setu_akola
+  Facebook: https://www.facebook.com/share/1Rw6G9U5Hw/
+- The SVG logo included here is a clean AROMA placeholder mark. Replace
+  assets/aroma-logo.svg with your approved original logo if you want an exact
+  match to a previous design.
