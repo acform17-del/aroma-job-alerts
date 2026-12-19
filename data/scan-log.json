@@ -1,0 +1,51 @@
+[
+  {
+    "source": "UPSC Recruitment Advertisements",
+    "url": "https://upsc.gov.in/whats-new",
+    "checked_at": "2026-12-19T07:25:15.819287+00:00",
+    "status": "ok",
+    "candidate_links_found": 10
+  },
+  {
+    "source": "Staff Selection Commission",
+    "url": "https://ssc.gov.in/",
+    "checked_at": "2026-12-19T07:25:18.344195+00:00",
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='ssc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ssc.gov.in', port=443) at 0x7fbc4a662510>, 'Connection to ssc.gov.in timed out. (connect timeout=25)'))"
+  },
+  {
+    "source": "Railway Recruitment Board notices (sample regional board)",
+    "url": "https://www.rrbcdg.gov.in/employment-notices.php",
+    "checked_at": "2026-12-19T07:25:43.365323+00:00",
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='www.rrbcdg.gov.in', port=443): Max retries exceeded with url: /employment-notices.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rrbcdg.gov.in', port=443) at 0x7fbc4a6628a0>, 'Connection to www.rrbcdg.gov.in timed out. (connect timeout=25)'))"
+  },
+  {
+    "source": "Institute of Banking Personnel Selection",
+    "url": "https://www.ibps.in/",
+    "checked_at": "2026-12-19T07:26:09.163329+00:00",
+    "status": "ok",
+    "candidate_links_found": 10
+  },
+  {
+    "source": "India Post vacancies",
+    "url": "https://www.indiapost.gov.in/vacancies",
+    "checked_at": "2026-12-19T07:26:11.864405+00:00",
+    "status": "ok",
+    "candidate_links_found": 5
+  },
+  {
+    "source": "Maharashtra Public Service Commission",
+    "url": "https://mpsc.gov.in/adv_notification/8",
+    "checked_at": "2026-12-19T07:26:13.795246+00:00",
+    "status": "ok",
+    "candidate_links_found": 0
+  },
+  {
+    "source": "Maharashtra Police recruitment",
+    "url": "https://www.mahapolice.gov.in/police-recruitment",
+    "checked_at": "2026-12-19T07:26:14.532052+00:00",
+    "status": "ok",
+    "candidate_links_found": 4
+  }
+]
