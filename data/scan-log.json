@@ -1,0 +1,51 @@
+[
+  {
+    "source": "UPSC Recruitment Advertisements",
+    "url": "https://upsc.gov.in/whats-new",
+    "checked_at": "2026-12-26T13:36:57.835125+00:00",
+    "status": "ok",
+    "candidate_links_found": 8
+  },
+  {
+    "source": "Staff Selection Commission",
+    "url": "https://ssc.gov.in/",
+    "checked_at": "2026-12-26T13:37:00.008989+00:00",
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='ssc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ssc.gov.in', port=443) at 0x7f50a4150da0>, 'Connection to ssc.gov.in timed out. (connect timeout=25)'))"
+  },
+  {
+    "source": "Railway Recruitment Board notices (sample regional board)",
+    "url": "https://www.rrbcdg.gov.in/employment-notices.php",
+    "checked_at": "2026-12-26T13:37:25.297989+00:00",
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='www.rrbcdg.gov.in', port=443): Max retries exceeded with url: /employment-notices.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rrbcdg.gov.in', port=443) at 0x7f50a4151160>, 'Connection to www.rrbcdg.gov.in timed out. (connect timeout=25)'))"
+  },
+  {
+    "source": "Institute of Banking Personnel Selection",
+    "url": "https://www.ibps.in/",
+    "checked_at": "2026-12-26T13:37:51.067921+00:00",
+    "status": "ok",
+    "candidate_links_found": 13
+  },
+  {
+    "source": "India Post vacancies",
+    "url": "https://www.indiapost.gov.in/vacancies",
+    "checked_at": "2026-12-26T13:37:53.094121+00:00",
+    "status": "ok",
+    "candidate_links_found": 5
+  },
+  {
+    "source": "Maharashtra Public Service Commission",
+    "url": "https://mpsc.gov.in/adv_notification/8",
+    "checked_at": "2026-12-26T13:37:54.861411+00:00",
+    "status": "ok",
+    "candidate_links_found": 0
+  },
+  {
+    "source": "Maharashtra Police recruitment",
+    "url": "https://www.mahapolice.gov.in/police-recruitment",
+    "checked_at": "2026-12-26T13:37:55.600377+00:00",
+    "status": "ok",
+    "candidate_links_found": 4
+  }
+]
