@@ -1,0 +1,51 @@
+[
+  {
+    "source": "UPSC Recruitment Advertisements",
+    "url": "https://upsc.gov.in/whats-new",
+    "checked_at": "2027-01-01T15:15:56.478349+00:00",
+    "status": "ok",
+    "candidate_links_found": 8
+  },
+  {
+    "source": "Staff Selection Commission",
+    "url": "https://ssc.gov.in/",
+    "checked_at": "2027-01-01T15:15:59.559373+00:00",
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='ssc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ssc.gov.in', port=443) at 0x7f68112ce990>, 'Connection to ssc.gov.in timed out. (connect timeout=25)'))"
+  },
+  {
+    "source": "Railway Recruitment Board notices (sample regional board)",
+    "url": "https://www.rrbcdg.gov.in/employment-notices.php",
+    "checked_at": "2027-01-01T15:16:24.846653+00:00",
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='www.rrbcdg.gov.in', port=443): Max retries exceeded with url: /employment-notices.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rrbcdg.gov.in', port=443) at 0x7f68112ceb40>, 'Connection to www.rrbcdg.gov.in timed out. (connect timeout=25)'))"
+  },
+  {
+    "source": "Institute of Banking Personnel Selection",
+    "url": "https://www.ibps.in/",
+    "checked_at": "2027-01-01T15:16:50.621249+00:00",
+    "status": "ok",
+    "candidate_links_found": 16
+  },
+  {
+    "source": "India Post vacancies",
+    "url": "https://www.indiapost.gov.in/vacancies",
+    "checked_at": "2027-01-01T15:16:52.638556+00:00",
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='www.indiapost.gov.in', port=443): Read timed out. (read timeout=25)"
+  },
+  {
+    "source": "Maharashtra Public Service Commission",
+    "url": "https://mpsc.gov.in/adv_notification/8",
+    "checked_at": "2027-01-01T15:17:18.186178+00:00",
+    "status": "ok",
+    "candidate_links_found": 0
+  },
+  {
+    "source": "Maharashtra Police recruitment",
+    "url": "https://www.mahapolice.gov.in/police-recruitment",
+    "checked_at": "2027-01-01T15:17:18.894034+00:00",
+    "status": "ok",
+    "candidate_links_found": 4
+  }
+]
